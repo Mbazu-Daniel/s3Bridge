@@ -1,0 +1,30 @@
+{
+  "name": "s3bridge",
+  "version": "1.0.0",
+  "description": "A unified SDK for managing files across AWS S3-compatible storage platforms (S3, Cloudflare R2, DigitalOcean Spaces)",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "s3",
+    "storage",
+    "cloudflare-r2",
+    "digitalocean-spaces",
+    "aws-s3",
+    "object-storage",
+    "cloud-storage"
+  ],
+  "author": "Daniel Mbazu <mbazudaniel97@gmail.com>",
+  "license": "MIT",
+  "peerDependencies": {
+    "@aws-sdk/client-s3": "^3.0.0",
+    "@aws-sdk/s3-request-presigner": "^3.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
